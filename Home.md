@@ -1,0 +1,7 @@
+# **Prática 03 - Cliente-Servidor e P2P**
+
+**Curso Superior de Tecnologia em
+ANÁLISE E DESENVOLVIMENTO DE SISTEMAS (ADS)**
+
+**CÓDIGO DA DISCIPLINA: ADS0029**
+**DISCIPLINA: REDES E SISTEMAS DISTRIBUÍDOS**
